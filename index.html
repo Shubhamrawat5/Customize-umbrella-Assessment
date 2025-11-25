@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Umbrella</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Umbrella Area -->
+        <div class="umbrella-section">
+            <div class="umbrella-wrapper">
+
+                <!-- Loader (shown while color changes) -->
+                <img id="umbrellaLoader" class="umbrella-loader" src="assets/loader_icon.svg" />
+
+                <!-- Umbrella Image -->
+                <img id="umbrellaImg" src="assets/blue_umbrella.png" alt="umbrella">
+
+                <!-- Logo Preview -->
+                <img id="logoPreview" class="logo-preview" />
+            </div>
+        </div>
+
+
+        <!-- Right: Controls -->
+        <div class="panel">
+            <h1 id="title">Custom Umbrella</h1>
+
+            <div class="swatches">
+                <div class="swatch" data-color="#FF3FAE" data-img="pink_umbrella.png" style="background:#FF3FAE"></div>
+                <div class="swatch" data-color="#0098DB" data-img="blue_umbrella.png" style="background:#0098DB"></div>
+                <div class="swatch" data-color="#F4C430" data-img="yellow_umbrella.png" style="background:#F4C430">
+                </div>
+            </div>
+
+            <p class="sub">Customize your umbrella</p>
+            <p class="note">Upload a logo for a live preview.</p>
+
+            <!-- Upload Button -->
+            <label class="upload-btn" id="uploadBtn">
+                <img src="assets/upload_icon.svg" class="upload-icon" id="uploadIcon">
+                <img src="assets/loader_icon.svg" class="upload-loader" id="uploadLoader">
+                <input type="file" id="logoInput" accept="image/png, image/jpeg">
+                UPLOAD LOGO
+            </label>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

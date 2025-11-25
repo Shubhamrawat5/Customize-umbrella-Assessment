@@ -1,0 +1,160 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #e5f6ff;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px;
+  height: 100vh;
+}
+
+.umbrella-section {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.umbrella-wrapper {
+  position: relative;
+}
+
+#umbrellaImg {
+  width: 420px;
+}
+
+.logo-preview {
+  position: absolute;
+  bottom: 0%;
+  left: 50%;
+  width: 110px;
+  transform: translate(-50%, -50%);
+  display: none;
+  opacity: 0.95;
+}
+
+.panel {
+  flex: 1;
+  padding: 40px;
+}
+
+h1 {
+  font-size: 42px;
+  margin-bottom: 20px;
+  transition: 0.3s ease;
+}
+
+.swatches {
+  display: flex;
+  gap: 12px;
+  margin: 15px 0 25px;
+}
+
+.swatch {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 3px solid #fff;
+  transition: 0.2s;
+}
+
+.swatch:hover {
+  transform: scale(1.15);
+}
+
+.sub {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.note {
+  margin: 8px 0 25px;
+  color: #444;
+}
+
+.upload-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 40px;
+  background: #0098db;
+  color: white;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.upload-btn input {
+  display: none;
+}
+
+.upload-btn .upload-icon {
+  width: 18px;
+  height: 18px;
+  filter: invert(1);
+}
+
+/* loader white filter */
+.filter-white {
+  filter: brightness(0) invert(1);
+}
+
+/* umbrella loader spinner */
+.umbrella-loader {
+  position: absolute;
+  width: 80px;
+  top: 50%;
+  left: 50%;
+  animation: spin 1.2s linear infinite;
+  display: none;
+}
+
+@keyframes spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* upload button—larger size */
+.upload-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 48px;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  user-select: none;
+  position: relative;
+}
+
+/* loader icon in button */
+.upload-loader {
+  width: 20px;
+  height: 20px;
+  animation: spin 1s linear infinite;
+  display: none;
+}
+
+/* icon white */
+.upload-icon,
+.upload-loader,
+.umbrella-loader {
+  filter: brightness(0) invert(1);
+}
+
+/* disable during loading */
+.disabled {
+  opacity: 0.6;
+  pointer-events: none;
+}
